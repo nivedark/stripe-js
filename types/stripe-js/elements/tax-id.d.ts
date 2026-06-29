@@ -311,7 +311,8 @@ export type ExternalTaxIdType =
   | 'cm_niu'
   | 'cv_nif'
   | 'bf_ifu'
-  | 'ph_tin';
+  | 'ph_tin'
+  | 'id_npwp';
 
 export interface StripeTaxIdElementOptions {
   /**
